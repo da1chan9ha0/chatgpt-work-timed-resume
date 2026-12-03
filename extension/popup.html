@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Work Timed Resume</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header><h1 data-i18n="extName"></h1><span class="version">v1.3.0</span></header>
+<p class="muted" data-i18n="intro"></p>
+<label for="language" data-i18n="language"></label>
+<select id="language"><option value="auto" data-i18n="auto"></option><option value="en">English</option><option value="zh_CN">简体中文</option><option value="zh_TW">繁體中文</option><option value="ja">日本語</option><option value="es">Español</option><option value="de">Deutsch</option><option value="fr">Français</option></select>
+<label for="url" data-i18n="url"></label><div class="url-row"><input id="url" type="url" placeholder="https://chatgpt.com/c/…"><button id="useTab" data-i18n="useTab"></button></div>
+<label for="when" data-i18n="when"></label><input id="when" type="datetime-local">
+<label for="message" data-i18n="message"></label><input id="message" maxlength="1000">
+<div class="row"><div><label for="interval" data-i18n="interval"></label><input id="interval" type="number" min="1" max="30" step="1" value="1"></div><div><label for="hours" data-i18n="hours"></label><input id="hours" type="number" min="1" max="48" step="1" value="12"></div></div>
+<div class="buttons"><button id="probe" data-i18n="probe"></button><button id="schedule" data-i18n="schedule"></button><button id="now" data-i18n="now"></button><button id="cancel" data-i18n="cancel"></button><button id="refresh" data-i18n="refresh"></button></div>
+<pre id="out" role="status" aria-live="polite"></pre><p class="muted" data-i18n="hint"></p>
+<script src="popup.js"></script></body></html>

@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "ChatGPT Work Reanudación programada"
+  },
+  "extDescription": {
+    "message": "Programa un mensaje en un chat de ChatGPT y reintenta si no se puede enviar."
+  },
+  "intro": {
+    "message": "Programa un mensaje y comprueba cuándo se puede enviar."
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "auto": {
+    "message": "Idioma del navegador"
+  },
+  "url": {
+    "message": "URL del chat"
+  },
+  "useTab": {
+    "message": "Usar pestaña actual"
+  },
+  "when": {
+    "message": "Inicio (hora local)"
+  },
+  "message": {
+    "message": "Mensaje (una línea)"
+  },
+  "defaultMessage": {
+    "message": "Continúa"
+  },
+  "interval": {
+    "message": "Intervalo (min)"
+  },
+  "hours": {
+    "message": "Espera máx. (horas)"
+  },
+  "probe": {
+    "message": "Comprobar (sin enviar)"
+  },
+  "schedule": {
+    "message": "Programar"
+  },
+  "now": {
+    "message": "Iniciar ahora"
+  },
+  "cancel": {
+    "message": "Cancelar plan"
+  },
+  "refresh": {
+    "message": "Actualizar estado"
+  },
+  "loading": {
+    "message": "Cargando…"
+  },
+  "hint": {
+    "message": "Mantén la pestaña y el navegador abiertos y el equipo activo. Se detiene si cambia el borrador o el chat, o si el envío es incierto. Cancelar no borra el borrador."
+  },
+  "confirmNow": {
+    "message": "¿Iniciar ahora? Se podrá enviar un mensaje real al chat elegido."
+  },
+  "noPlan": {
+    "message": "No hay plan"
+  },
+  "startLabel": {
+    "message": "Inicio: {time}"
+  },
+  "nextLabel": {
+    "message": "Próxima comprobación: {time}"
+  },
+  "deadlineLabel": {
+    "message": "Límite: {time}"
+  },
+  "countLabel": {
+    "message": "Comprobaciones: {checks}; clics de envío: {clicks}"
+  },
+  "lastLabel": {
+    "message": "Última comprobación: {time}"
+  },
+  "failure": {
+    "message": "Error: {detail}"
+  },
+  "scheduled": {
+    "message": "Programado"
+  },
+  "waiting": {
+    "message": "Esperando disponibilidad"
+  },
+  "running": {
+    "message": "En curso"
+  },
+  "submitted": {
+    "message": "Nuevo mensaje de usuario detectado"
+  },
+  "clicked": {
+    "message": "Clic realizado; verifica el envío"
+  },
+  "blocked": {
+    "message": "Detenido"
+  },
+  "unknown": {
+    "message": "Resultado incierto; detenido"
+  },
+  "expired": {
+    "message": "Tiempo de espera agotado"
+  },
+  "cancelled": {
+    "message": "Cancelado"
+  },
+  "checked": {
+    "message": "Comprobación correcta"
+  },
+  "multiTabs": {
+    "message": "Abre una sola pestaña del chat objetivo."
+  },
+  "noTab": {
+    "message": "No se encontró la pestaña del chat."
+  },
+  "idMismatch": {
+    "message": "El ID del chat no coincide."
+  },
+  "noComposer": {
+    "message": "No se encontró un campo único; no se envió nada."
+  },
+  "busy": {
+    "message": "El chat está generando; se detuvo para evitar duplicados."
+  },
+  "draft": {
+    "message": "Ya hay un borrador; no se sobrescribe."
+  },
+  "probeOk": {
+    "message": "Chat correcto y campo vacío; no se envió nada."
+  },
+  "newMessage": {
+    "message": "Nuevo mensaje coincidente; no se enviará más. Verifica Work por separado."
+  },
+  "historyChanged": {
+    "message": "Cambió el historial; se detuvo para evitar un envío incorrecto."
+  },
+  "draftChanged": {
+    "message": "El borrador de la extensión cambió o desapareció; detenido."
+  },
+  "notEditable": {
+    "message": "El campo aún no es editable; se comprobará de nuevo."
+  },
+  "pageChanged": {
+    "message": "Cambió el estado de la página; detenido."
+  },
+  "inputFailed": {
+    "message": "Falló la entrada automática; no se envió nada."
+  },
+  "preflight": {
+    "message": "Falló la comprobación previa al envío; detenido."
+  },
+  "sendUnavailable": {
+    "message": "Botón de envío no disponible; se conserva el borrador."
+  },
+  "afterClickChanged": {
+    "message": "Cambió la página o el chat tras el clic; envío incierto. Detenido."
+  },
+  "clickedVerify": {
+    "message": "Campo vacío o generación iniciada tras el clic. Verifica el envío; no se reintenta."
+  },
+  "quotaRetry": {
+    "message": "Nuevo rechazo explícito por cuota; borrador sin cambios y sin nuevo mensaje. Se reintentará."
+  },
+  "uncertainClick": {
+    "message": "Se hizo clic una vez sin confirmación ni rechazo claro por cuota. Detenido para evitar duplicados."
+  },
+  "noResult": {
+    "message": "La página no devolvió un resultado."
+  },
+  "interruptedRun": {
+    "message": "Intento anterior interrumpido; envío incierto. Detenido."
+  },
+  "deadline": {
+    "message": "Tiempo máximo alcanzado; puede quedar un borrador."
+  },
+  "checking": {
+    "message": "Comprobando o intentando enviar…"
+  },
+  "runError": {
+    "message": "Error de ejecución; detenido para evitar envíos erróneos o duplicados."
+  },
+  "upgrade": {
+    "message": "Plan activo cancelado al actualizar. Crea uno nuevo."
+  },
+  "invalidUrl": {
+    "message": "Introduce una URL válida de chat de ChatGPT."
+  },
+  "invalidFields": {
+    "message": "Comprueba URL, hora futura, mensaje de una línea, intervalo (1–30 min) y espera (1–48 h)."
+  },
+  "activePlan": {
+    "message": "Ya existe un plan activo; cancélalo primero."
+  },
+  "waitStart": {
+    "message": "Esperando inicio."
+  },
+  "cancelDetail": {
+    "message": "Comprobaciones canceladas; no se borra el borrador."
+  },
+  "unknownAction": {
+    "message": "Acción desconocida."
+  }
+}

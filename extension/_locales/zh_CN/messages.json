@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "ChatGPT Work 定时续跑"
+  },
+  "extDescription": {
+    "message": "为指定 ChatGPT 会话定时发送消息，发送不可用时自动重试。"
+  },
+  "intro": {
+    "message": "定时填入一次消息；发送不可用时持续检查。"
+  },
+  "language": {
+    "message": "界面语言"
+  },
+  "auto": {
+    "message": "跟随浏览器"
+  },
+  "url": {
+    "message": "目标会话网址"
+  },
+  "useTab": {
+    "message": "使用当前标签页"
+  },
+  "when": {
+    "message": "开始时间（电脑本地时间）"
+  },
+  "message": {
+    "message": "发送内容（单行）"
+  },
+  "defaultMessage": {
+    "message": "继续"
+  },
+  "interval": {
+    "message": "检查间隔（分钟）"
+  },
+  "hours": {
+    "message": "最长等待（小时）"
+  },
+  "probe": {
+    "message": "检查页面（不发送）"
+  },
+  "schedule": {
+    "message": "设置定时"
+  },
+  "now": {
+    "message": "立即开始续跑"
+  },
+  "cancel": {
+    "message": "取消计划"
+  },
+  "refresh": {
+    "message": "刷新状态"
+  },
+  "loading": {
+    "message": "读取状态…"
+  },
+  "hint": {
+    "message": "保持目标标签页打开、浏览器运行及电脑唤醒。草稿、会话变化或发送结果不明确时停止；取消不清除草稿。"
+  },
+  "confirmNow": {
+    "message": "立即开始？将向指定会话真实发送消息。"
+  },
+  "noPlan": {
+    "message": "没有定时计划"
+  },
+  "startLabel": {
+    "message": "开始：{time}"
+  },
+  "nextLabel": {
+    "message": "下次检查：{time}"
+  },
+  "deadlineLabel": {
+    "message": "最晚停止：{time}"
+  },
+  "countLabel": {
+    "message": "已检查 {checks} 次；点击发送 {clicks} 次"
+  },
+  "lastLabel": {
+    "message": "最近检查：{time}"
+  },
+  "failure": {
+    "message": "失败：{detail}"
+  },
+  "scheduled": {
+    "message": "已设置，等待执行"
+  },
+  "waiting": {
+    "message": "等待发送条件恢复"
+  },
+  "running": {
+    "message": "执行中"
+  },
+  "submitted": {
+    "message": "已检测到新增用户消息"
+  },
+  "clicked": {
+    "message": "已点击发送（请核实）"
+  },
+  "blocked": {
+    "message": "已停止"
+  },
+  "unknown": {
+    "message": "结果不明确，已停止"
+  },
+  "expired": {
+    "message": "已达到最长等待时间"
+  },
+  "cancelled": {
+    "message": "已取消"
+  },
+  "checked": {
+    "message": "检查通过"
+  },
+  "multiTabs": {
+    "message": "目标会话打开了多个标签页，请仅保留一个。"
+  },
+  "noTab": {
+    "message": "未找到目标会话标签页。"
+  },
+  "idMismatch": {
+    "message": "会话 ID 不匹配。"
+  },
+  "noComposer": {
+    "message": "未找到唯一输入框；未发送。"
+  },
+  "busy": {
+    "message": "任务正在生成，停止以免重复。"
+  },
+  "draft": {
+    "message": "输入框已有草稿，不覆盖。"
+  },
+  "probeOk": {
+    "message": "找到正确会话和空输入框；未发送任何消息。"
+  },
+  "newMessage": {
+    "message": "检测到新增同内容用户消息；停止发送。请另行确认 Work 是否继续执行。"
+  },
+  "historyChanged": {
+    "message": "会话历史发生变化，停止以免误发。"
+  },
+  "draftChanged": {
+    "message": "此前由扩展写入的草稿已改变或消失，停止。"
+  },
+  "notEditable": {
+    "message": "输入框暂不可编辑，下次再检查。"
+  },
+  "pageChanged": {
+    "message": "页面状态已变化，停止。"
+  },
+  "inputFailed": {
+    "message": "自动输入未成功，未发送。"
+  },
+  "preflight": {
+    "message": "发送前校验失败，停止。"
+  },
+  "sendUnavailable": {
+    "message": "发送按钮尚不可用，保留草稿，下次检查。"
+  },
+  "afterClickChanged": {
+    "message": "点击发送后页面或会话变化，结果不明确，已停止。"
+  },
+  "clickedVerify": {
+    "message": "已点击，输入框清空或任务开始；为避免重复，不再发送，请核实。"
+  },
+  "quotaRetry": {
+    "message": "本次点击后出现新的明确额度拒绝，草稿仍在且无新增消息；等待下次重试。"
+  },
+  "uncertainClick": {
+    "message": "已点击一次，但没有明确的成功或额度拒绝证据；停止以防重复发送。"
+  },
+  "noResult": {
+    "message": "页面未返回执行结果。"
+  },
+  "interruptedRun": {
+    "message": "上次执行意外中断，无法确认是否发送；已停止。"
+  },
+  "deadline": {
+    "message": "已达到最大等待时间；可能留有草稿。"
+  },
+  "checking": {
+    "message": "正在检查或尝试发送…"
+  },
+  "runError": {
+    "message": "执行异常；停止以防误发或重复发送。"
+  },
+  "upgrade": {
+    "message": "升级已取消旧活动计划，请重新设置。"
+  },
+  "invalidUrl": {
+    "message": "请输入有效的 ChatGPT 会话网址。"
+  },
+  "invalidFields": {
+    "message": "请检查网址、未来时间、单行消息、间隔（1–30分钟）和等待时长（1–48小时）。"
+  },
+  "activePlan": {
+    "message": "已有活动计划，请先取消。"
+  },
+  "waitStart": {
+    "message": "等待执行。"
+  },
+  "cancelDetail": {
+    "message": "已取消后续检查；不会自动清除草稿。"
+  },
+  "unknownAction": {
+    "message": "未知操作。"
+  }
+}

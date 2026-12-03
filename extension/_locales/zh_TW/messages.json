@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "ChatGPT Work 定時續跑"
+  },
+  "extDescription": {
+    "message": "為指定 ChatGPT 對話定時傳送訊息，無法傳送時自動重試。"
+  },
+  "intro": {
+    "message": "定時填入一次訊息；無法傳送時持續檢查。"
+  },
+  "language": {
+    "message": "介面語言"
+  },
+  "auto": {
+    "message": "跟隨瀏覽器"
+  },
+  "url": {
+    "message": "目標對話網址"
+  },
+  "useTab": {
+    "message": "使用目前分頁"
+  },
+  "when": {
+    "message": "開始時間（電腦本地時間）"
+  },
+  "message": {
+    "message": "傳送內容（單行）"
+  },
+  "defaultMessage": {
+    "message": "繼續"
+  },
+  "interval": {
+    "message": "檢查間隔（分鐘）"
+  },
+  "hours": {
+    "message": "最長等待（小時）"
+  },
+  "probe": {
+    "message": "檢查頁面（不傳送）"
+  },
+  "schedule": {
+    "message": "設定定時"
+  },
+  "now": {
+    "message": "立即開始續跑"
+  },
+  "cancel": {
+    "message": "取消計畫"
+  },
+  "refresh": {
+    "message": "重新整理狀態"
+  },
+  "loading": {
+    "message": "讀取狀態…"
+  },
+  "hint": {
+    "message": "保持目標分頁開啟、瀏覽器執行及電腦喚醒。草稿、對話變更或傳送結果不明時停止；取消不清除草稿。"
+  },
+  "confirmNow": {
+    "message": "立即開始？將向指定對話實際傳送訊息。"
+  },
+  "noPlan": {
+    "message": "沒有定時計畫"
+  },
+  "startLabel": {
+    "message": "開始：{time}"
+  },
+  "nextLabel": {
+    "message": "下次檢查：{time}"
+  },
+  "deadlineLabel": {
+    "message": "最晚停止：{time}"
+  },
+  "countLabel": {
+    "message": "已檢查 {checks} 次；點擊傳送 {clicks} 次"
+  },
+  "lastLabel": {
+    "message": "最近檢查：{time}"
+  },
+  "failure": {
+    "message": "失敗：{detail}"
+  },
+  "scheduled": {
+    "message": "已設定，等待執行"
+  },
+  "waiting": {
+    "message": "等待傳送條件恢復"
+  },
+  "running": {
+    "message": "執行中"
+  },
+  "submitted": {
+    "message": "已偵測到新增使用者訊息"
+  },
+  "clicked": {
+    "message": "已點擊傳送（請確認）"
+  },
+  "blocked": {
+    "message": "已停止"
+  },
+  "unknown": {
+    "message": "結果不明，已停止"
+  },
+  "expired": {
+    "message": "已達最長等待時間"
+  },
+  "cancelled": {
+    "message": "已取消"
+  },
+  "checked": {
+    "message": "檢查通過"
+  },
+  "multiTabs": {
+    "message": "目標對話開啟了多個分頁，請僅保留一個。"
+  },
+  "noTab": {
+    "message": "找不到目標對話分頁。"
+  },
+  "idMismatch": {
+    "message": "對話 ID 不符。"
+  },
+  "noComposer": {
+    "message": "找不到唯一輸入框；未傳送。"
+  },
+  "busy": {
+    "message": "任務正在生成，停止以免重複。"
+  },
+  "draft": {
+    "message": "輸入框已有草稿，不覆蓋。"
+  },
+  "probeOk": {
+    "message": "找到正確對話及空白輸入框；未傳送任何訊息。"
+  },
+  "newMessage": {
+    "message": "偵測到相同內容的新使用者訊息；停止傳送。請另行確認 Work 是否繼續執行。"
+  },
+  "historyChanged": {
+    "message": "對話歷史發生變更，停止以免誤傳。"
+  },
+  "draftChanged": {
+    "message": "擴充功能填入的草稿已變更或消失，停止。"
+  },
+  "notEditable": {
+    "message": "輸入框暫時無法編輯，下次再檢查。"
+  },
+  "pageChanged": {
+    "message": "頁面狀態已變更，停止。"
+  },
+  "inputFailed": {
+    "message": "自動輸入未成功，未傳送。"
+  },
+  "preflight": {
+    "message": "傳送前檢查失敗，停止。"
+  },
+  "sendUnavailable": {
+    "message": "傳送按鈕尚不可用，保留草稿，下次檢查。"
+  },
+  "afterClickChanged": {
+    "message": "點擊傳送後頁面或對話變更，結果不明，已停止。"
+  },
+  "clickedVerify": {
+    "message": "已點擊，輸入框清空或任務開始；為避免重複，不再傳送，請確認。"
+  },
+  "quotaRetry": {
+    "message": "本次點擊後出現新的明確額度拒絕，草稿仍在且無新訊息；等待下次重試。"
+  },
+  "uncertainClick": {
+    "message": "已點擊一次，但沒有明確的成功或額度拒絕證據；停止以防重複傳送。"
+  },
+  "noResult": {
+    "message": "頁面未回傳執行結果。"
+  },
+  "interruptedRun": {
+    "message": "上次執行意外中斷，無法確認是否傳送；已停止。"
+  },
+  "deadline": {
+    "message": "已達最大等待時間；可能留有草稿。"
+  },
+  "checking": {
+    "message": "正在檢查或嘗試傳送…"
+  },
+  "runError": {
+    "message": "執行異常；停止以防誤傳或重複傳送。"
+  },
+  "upgrade": {
+    "message": "升級已取消舊活動計畫，請重新設定。"
+  },
+  "invalidUrl": {
+    "message": "請輸入有效的 ChatGPT 對話網址。"
+  },
+  "invalidFields": {
+    "message": "請檢查網址、未來時間、單行訊息、間隔（1–30分鐘）及等待時長（1–48小時）。"
+  },
+  "activePlan": {
+    "message": "已有活動計畫，請先取消。"
+  },
+  "waitStart": {
+    "message": "等待執行。"
+  },
+  "cancelDetail": {
+    "message": "已取消後續檢查；不會自動清除草稿。"
+  },
+  "unknownAction": {
+    "message": "未知操作。"
+  }
+}

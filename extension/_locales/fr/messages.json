@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "ChatGPT Work Reprise programmée"
+  },
+  "extDescription": {
+    "message": "Planifie un message dans un chat ChatGPT et réessaie si l’envoi est indisponible."
+  },
+  "intro": {
+    "message": "Planifiez un message et attendez que l’envoi soit disponible."
+  },
+  "language": {
+    "message": "Langue"
+  },
+  "auto": {
+    "message": "Langue du navigateur"
+  },
+  "url": {
+    "message": "URL du chat"
+  },
+  "useTab": {
+    "message": "Utiliser l’onglet actuel"
+  },
+  "when": {
+    "message": "Début (heure locale)"
+  },
+  "message": {
+    "message": "Message (une ligne)"
+  },
+  "defaultMessage": {
+    "message": "Continue"
+  },
+  "interval": {
+    "message": "Intervalle (min)"
+  },
+  "hours": {
+    "message": "Attente max. (heures)"
+  },
+  "probe": {
+    "message": "Vérifier (sans envoi)"
+  },
+  "schedule": {
+    "message": "Planifier"
+  },
+  "now": {
+    "message": "Démarrer maintenant"
+  },
+  "cancel": {
+    "message": "Annuler le plan"
+  },
+  "refresh": {
+    "message": "Actualiser l’état"
+  },
+  "loading": {
+    "message": "Chargement…"
+  },
+  "hint": {
+    "message": "Gardez l’onglet et le navigateur ouverts, et l’ordinateur éveillé. Arrêt si le brouillon ou le chat change, ou si l’envoi est incertain. L’annulation ne vide pas le brouillon."
+  },
+  "confirmNow": {
+    "message": "Démarrer maintenant ? Un vrai message pourra être envoyé au chat choisi."
+  },
+  "noPlan": {
+    "message": "Aucune planification"
+  },
+  "startLabel": {
+    "message": "Début : {time}"
+  },
+  "nextLabel": {
+    "message": "Prochaine vérification : {time}"
+  },
+  "deadlineLabel": {
+    "message": "Échéance : {time}"
+  },
+  "countLabel": {
+    "message": "Vérifications : {checks} ; clics d’envoi : {clicks}"
+  },
+  "lastLabel": {
+    "message": "Dernière vérification : {time}"
+  },
+  "failure": {
+    "message": "Erreur : {detail}"
+  },
+  "scheduled": {
+    "message": "Planifié"
+  },
+  "waiting": {
+    "message": "En attente de disponibilité"
+  },
+  "running": {
+    "message": "En cours"
+  },
+  "submitted": {
+    "message": "Nouveau message utilisateur détecté"
+  },
+  "clicked": {
+    "message": "Clic effectué ; vérifier l’envoi"
+  },
+  "blocked": {
+    "message": "Arrêté"
+  },
+  "unknown": {
+    "message": "Résultat incertain ; arrêt"
+  },
+  "expired": {
+    "message": "Délai d’attente écoulé"
+  },
+  "cancelled": {
+    "message": "Annulé"
+  },
+  "checked": {
+    "message": "Vérification réussie"
+  },
+  "multiTabs": {
+    "message": "Ouvrez un seul onglet pour le chat cible."
+  },
+  "noTab": {
+    "message": "Onglet du chat cible introuvable."
+  },
+  "idMismatch": {
+    "message": "L’identifiant du chat ne correspond pas."
+  },
+  "noComposer": {
+    "message": "Champ de saisie unique introuvable ; aucun envoi."
+  },
+  "busy": {
+    "message": "Génération en cours ; arrêt pour éviter les doublons."
+  },
+  "draft": {
+    "message": "Un brouillon existe ; il n’est pas écrasé."
+  },
+  "probeOk": {
+    "message": "Chat correct et champ vide ; aucun envoi."
+  },
+  "newMessage": {
+    "message": "Nouveau message correspondant détecté ; plus d’envoi. Vérifiez Work séparément."
+  },
+  "historyChanged": {
+    "message": "Historique modifié ; arrêt pour éviter un envoi incorrect."
+  },
+  "draftChanged": {
+    "message": "Le brouillon de l’extension a changé ou disparu ; arrêt."
+  },
+  "notEditable": {
+    "message": "Champ non modifiable pour l’instant ; nouvelle vérification prévue."
+  },
+  "pageChanged": {
+    "message": "État de la page modifié ; arrêt."
+  },
+  "inputFailed": {
+    "message": "Saisie automatique échouée ; aucun envoi."
+  },
+  "preflight": {
+    "message": "Vérification avant envoi échouée ; arrêt."
+  },
+  "sendUnavailable": {
+    "message": "Bouton d’envoi indisponible ; brouillon conservé."
+  },
+  "afterClickChanged": {
+    "message": "Page ou chat modifié après le clic ; envoi incertain. Arrêt."
+  },
+  "clickedVerify": {
+    "message": "Champ vidé ou génération démarrée. Vérifiez l’envoi ; aucun nouvel essai."
+  },
+  "quotaRetry": {
+    "message": "Nouveau refus explicite de quota ; brouillon intact et aucun nouveau message. Nouvel essai prévu."
+  },
+  "uncertainClick": {
+    "message": "Un clic sans acceptation ni refus de quota clair. Arrêt pour éviter les doublons."
+  },
+  "noResult": {
+    "message": "La page n’a renvoyé aucun résultat."
+  },
+  "interruptedRun": {
+    "message": "Tentative précédente interrompue ; envoi incertain. Arrêt."
+  },
+  "deadline": {
+    "message": "Attente maximale atteinte ; un brouillon peut subsister."
+  },
+  "checking": {
+    "message": "Vérification ou tentative d’envoi…"
+  },
+  "runError": {
+    "message": "Erreur d’exécution ; arrêt pour éviter les erreurs ou doublons."
+  },
+  "upgrade": {
+    "message": "Plan actif annulé lors de la mise à jour. Replanifiez."
+  },
+  "invalidUrl": {
+    "message": "Saisissez une URL de chat ChatGPT valide."
+  },
+  "invalidFields": {
+    "message": "Vérifiez URL, heure future, message sur une ligne, intervalle (1–30 min) et attente (1–48 h)."
+  },
+  "activePlan": {
+    "message": "Un plan est actif ; annulez-le d’abord."
+  },
+  "waitStart": {
+    "message": "En attente du démarrage."
+  },
+  "cancelDetail": {
+    "message": "Vérifications annulées ; brouillon non effacé."
+  },
+  "unknownAction": {
+    "message": "Action inconnue."
+  }
+}

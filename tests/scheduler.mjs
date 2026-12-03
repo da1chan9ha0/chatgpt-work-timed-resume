@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import vm from 'node:vm';
+import {readFileSync} from 'node:fs';
+const code=readFileSync(new URL('../extension/worker.js',import.meta.url),'utf8');
+const id='11111111-2222-4333-8444-555555555555',url='https://chatgpt.com/c/'+id;
+let now=1800000000000,store={},scheduled=null,injects=0,results=[];
+const events={};const event=name=>({addListener:fn=>events[name]=fn});
+const chrome={runtime:{id:'fixture',onMessage:event('message'),onStartup:event('startup'),onInstalled:event('installed')},storage:{local:{get:async k=>({[k]:structuredClone(store[k])}),set:async o=>Object.assign(store,structuredClone(o))}},alarms:{create:async(n,o)=>scheduled=o.when,clear:async()=>{scheduled=null;return true;},onAlarm:event('alarm')},tabs:{query:async()=>[{id:1,url}]},scripting:{executeScript:async o=>{if(o.args[2])return [{result:{status:'checked',detail:'probeOk'}}];injects++;return [{result:results.shift()}];}}};
+class FakeDate extends Date{static now(){return now;}}
+vm.runInNewContext(code,{chrome,Date:FakeDate,URL,console});
+const call=m=>new Promise((resolve,reject)=>events.message(m,{id:'fixture'},r=>r.ok?resolve(r.value):reject(Error(r.error))));
+const status=()=>call({type:'status'});
+const run=async()=>{events.alarm({name:'work-resume'});return status();};
+const plan=()=>call({type:'schedule',url,message:'Continue',when:now+60000,interval:1,hours:12});
+let j=await plan();assert.equal(j.status,'scheduled');assert.equal(scheduled,j.when);
+assert.equal((await run()).status,'scheduled');assert.equal(injects,0);
+now=j.when;results.push({status:'waiting',detail:'sendUnavailable',baseline:{count:0,last:'',matching:0}});j=await run();assert.equal(j.status,'waiting');assert.equal(scheduled,now+60000);
+events.startup();await status();assert.equal(scheduled,now+60000);
+now=scheduled;results.push({status:'submitted',detail:'newMessage',clicked:true});j=await run();assert.equal(j.status,'submitted');assert.equal(j.clicks,1);assert.equal(scheduled,null);await run();assert.equal(injects,2);
+console.log('PASS schedule, persistence, retry alarm, submitted stop');
+j=await plan();await call({type:'cancel'});assert.equal(scheduled,null);assert.equal((await status()).status,'cancelled');console.log('PASS cancel');
+j=await plan();store.job.schema=undefined;events.installed();j=await status();assert.equal(j.status,'cancelled');assert.equal(j.detail,'upgrade');assert.equal(scheduled,null);console.log('PASS legacy-plan upgrade guard');
+j=await plan();store.job.status='running';events.startup();j=await status();assert.equal(j.status,'unknown');assert.equal(scheduled,null);console.log('PASS interrupted execution fails closed');

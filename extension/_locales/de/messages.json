@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "ChatGPT Work Zeitgesteuerte Fortsetzung"
+  },
+  "extDescription": {
+    "message": "Nachrichten für einen Chat planen und bei nicht verfügbarem Senden erneut prüfen."
+  },
+  "intro": {
+    "message": "Eine Nachricht planen und auf die Sendemöglichkeit warten."
+  },
+  "language": {
+    "message": "Sprache"
+  },
+  "auto": {
+    "message": "Browsersprache"
+  },
+  "url": {
+    "message": "Chat-URL"
+  },
+  "useTab": {
+    "message": "Aktuellen Tab verwenden"
+  },
+  "when": {
+    "message": "Startzeit (Ortszeit)"
+  },
+  "message": {
+    "message": "Nachricht (eine Zeile)"
+  },
+  "defaultMessage": {
+    "message": "Weiter"
+  },
+  "interval": {
+    "message": "Prüfintervall (Min.)"
+  },
+  "hours": {
+    "message": "Max. Wartezeit (Std.)"
+  },
+  "probe": {
+    "message": "Prüfen (ohne Senden)"
+  },
+  "schedule": {
+    "message": "Planen"
+  },
+  "now": {
+    "message": "Jetzt starten"
+  },
+  "cancel": {
+    "message": "Plan abbrechen"
+  },
+  "refresh": {
+    "message": "Status aktualisieren"
+  },
+  "loading": {
+    "message": "Wird geladen…"
+  },
+  "hint": {
+    "message": "Zieltab und Browser offen, Computer wach halten. Bei Änderungen am Entwurf oder Chat sowie unklarer Zustellung wird gestoppt. Abbrechen löscht keinen Entwurf."
+  },
+  "confirmNow": {
+    "message": "Jetzt starten? Eine echte Nachricht kann an den Zielchat gesendet werden."
+  },
+  "noPlan": {
+    "message": "Kein geplanter Auftrag"
+  },
+  "startLabel": {
+    "message": "Start: {time}"
+  },
+  "nextLabel": {
+    "message": "Nächste Prüfung: {time}"
+  },
+  "deadlineLabel": {
+    "message": "Frist: {time}"
+  },
+  "countLabel": {
+    "message": "Prüfungen: {checks}; Sendeklicks: {clicks}"
+  },
+  "lastLabel": {
+    "message": "Letzte Prüfung: {time}"
+  },
+  "failure": {
+    "message": "Fehler: {detail}"
+  },
+  "scheduled": {
+    "message": "Geplant"
+  },
+  "waiting": {
+    "message": "Warte auf Sendemöglichkeit"
+  },
+  "running": {
+    "message": "Läuft"
+  },
+  "submitted": {
+    "message": "Neue Nutzernachricht erkannt"
+  },
+  "clicked": {
+    "message": "Geklickt; Zustellung prüfen"
+  },
+  "blocked": {
+    "message": "Gestoppt"
+  },
+  "unknown": {
+    "message": "Ergebnis unklar; gestoppt"
+  },
+  "expired": {
+    "message": "Wartezeit abgelaufen"
+  },
+  "cancelled": {
+    "message": "Abgebrochen"
+  },
+  "checked": {
+    "message": "Prüfung bestanden"
+  },
+  "multiTabs": {
+    "message": "Genau einen Tab für den Zielchat öffnen."
+  },
+  "noTab": {
+    "message": "Zielchat-Tab nicht gefunden."
+  },
+  "idMismatch": {
+    "message": "Chat-ID stimmt nicht überein."
+  },
+  "noComposer": {
+    "message": "Kein eindeutiges Eingabefeld; nichts gesendet."
+  },
+  "busy": {
+    "message": "Chat generiert; zur Duplikatvermeidung gestoppt."
+  },
+  "draft": {
+    "message": "Entwurf vorhanden; nicht überschrieben."
+  },
+  "probeOk": {
+    "message": "Richtiger Chat und leeres Eingabefeld; nichts gesendet."
+  },
+  "newMessage": {
+    "message": "Passende neue Nachricht erkannt; kein weiterer Versand. Work separat prüfen."
+  },
+  "historyChanged": {
+    "message": "Chatverlauf geändert; gestoppt, um Fehlversand zu vermeiden."
+  },
+  "draftChanged": {
+    "message": "Entwurf der Erweiterung geändert oder verschwunden; gestoppt."
+  },
+  "notEditable": {
+    "message": "Eingabefeld noch nicht editierbar; erneute Prüfung folgt."
+  },
+  "pageChanged": {
+    "message": "Seitenzustand geändert; gestoppt."
+  },
+  "inputFailed": {
+    "message": "Automatische Eingabe fehlgeschlagen; nichts gesendet."
+  },
+  "preflight": {
+    "message": "Vorabprüfung fehlgeschlagen; gestoppt."
+  },
+  "sendUnavailable": {
+    "message": "Sendeschaltfläche nicht verfügbar; Entwurf bleibt erhalten."
+  },
+  "afterClickChanged": {
+    "message": "Seite oder Chat nach Klick geändert; Zustellung unklar. Gestoppt."
+  },
+  "clickedVerify": {
+    "message": "Eingabefeld leer oder Generierung gestartet. Zustellung prüfen; kein erneuter Versand."
+  },
+  "quotaRetry": {
+    "message": "Neue ausdrückliche Kontingentablehnung; Entwurf unverändert, keine neue Nachricht. Erneuter Versuch folgt."
+  },
+  "uncertainClick": {
+    "message": "Ein Klick ohne klare Annahme oder Kontingentablehnung. Zur Duplikatvermeidung gestoppt."
+  },
+  "noResult": {
+    "message": "Seite lieferte kein Ergebnis."
+  },
+  "interruptedRun": {
+    "message": "Vorheriger Versuch unterbrochen; Zustellung unklar. Gestoppt."
+  },
+  "deadline": {
+    "message": "Maximale Wartezeit erreicht; Entwurf kann verbleiben."
+  },
+  "checking": {
+    "message": "Prüfung oder Sendeversuch…"
+  },
+  "runError": {
+    "message": "Ausführungsfehler; zur Vermeidung von Fehlversand oder Duplikaten gestoppt."
+  },
+  "upgrade": {
+    "message": "Aktiver Plan beim Update abgebrochen. Neu planen."
+  },
+  "invalidUrl": {
+    "message": "Gültige ChatGPT-Chat-URL eingeben."
+  },
+  "invalidFields": {
+    "message": "URL, zukünftige Zeit, einzeilige Nachricht, Intervall (1–30 Min.) und Wartezeit (1–48 Std.) prüfen."
+  },
+  "activePlan": {
+    "message": "Aktiver Plan vorhanden; zuerst abbrechen."
+  },
+  "waitStart": {
+    "message": "Warte auf Start."
+  },
+  "cancelDetail": {
+    "message": "Weitere Prüfungen abgebrochen; Entwurf bleibt."
+  },
+  "unknownAction": {
+    "message": "Unbekannte Aktion."
+  }
+}

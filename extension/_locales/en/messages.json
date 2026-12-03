@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "ChatGPT Work Timed Resume"
+  },
+  "extDescription": {
+    "message": "Schedule a message in a selected ChatGPT chat and retry when sending is unavailable."
+  },
+  "intro": {
+    "message": "Schedule one message; wait and retry when sending is unavailable."
+  },
+  "language": {
+    "message": "Language"
+  },
+  "auto": {
+    "message": "Browser default"
+  },
+  "url": {
+    "message": "Target chat URL"
+  },
+  "useTab": {
+    "message": "Use current tab"
+  },
+  "when": {
+    "message": "Start time (local)"
+  },
+  "message": {
+    "message": "Message (one line)"
+  },
+  "defaultMessage": {
+    "message": "Continue"
+  },
+  "interval": {
+    "message": "Check interval (min)"
+  },
+  "hours": {
+    "message": "Max wait (hours)"
+  },
+  "probe": {
+    "message": "Check (no send)"
+  },
+  "schedule": {
+    "message": "Schedule"
+  },
+  "now": {
+    "message": "Start now"
+  },
+  "cancel": {
+    "message": "Cancel plan"
+  },
+  "refresh": {
+    "message": "Refresh status"
+  },
+  "loading": {
+    "message": "Loading…"
+  },
+  "hint": {
+    "message": "Keep the target tab open, browser running and computer awake. The extension stops if the draft or chat changes, or delivery is uncertain. Cancel does not clear drafts."
+  },
+  "confirmNow": {
+    "message": "Start now? A real message may be sent to the selected chat."
+  },
+  "noPlan": {
+    "message": "No scheduled plan"
+  },
+  "startLabel": {
+    "message": "Start: {time}"
+  },
+  "nextLabel": {
+    "message": "Next check: {time}"
+  },
+  "deadlineLabel": {
+    "message": "Deadline: {time}"
+  },
+  "countLabel": {
+    "message": "Checks: {checks}; send clicks: {clicks}"
+  },
+  "lastLabel": {
+    "message": "Last check: {time}"
+  },
+  "failure": {
+    "message": "Error: {detail}"
+  },
+  "scheduled": {
+    "message": "Scheduled"
+  },
+  "waiting": {
+    "message": "Waiting for send availability"
+  },
+  "running": {
+    "message": "Running"
+  },
+  "submitted": {
+    "message": "New user message detected"
+  },
+  "clicked": {
+    "message": "Clicked; verify delivery"
+  },
+  "blocked": {
+    "message": "Stopped"
+  },
+  "unknown": {
+    "message": "Uncertain result; stopped"
+  },
+  "expired": {
+    "message": "Wait limit reached"
+  },
+  "cancelled": {
+    "message": "Cancelled"
+  },
+  "checked": {
+    "message": "Check passed"
+  },
+  "multiTabs": {
+    "message": "Open exactly one tab for the target chat."
+  },
+  "noTab": {
+    "message": "Target chat tab not found."
+  },
+  "idMismatch": {
+    "message": "Chat ID mismatch."
+  },
+  "noComposer": {
+    "message": "No unique composer found; nothing sent."
+  },
+  "busy": {
+    "message": "Chat is generating; stopped to avoid duplication."
+  },
+  "draft": {
+    "message": "Composer already has a draft; not overwritten."
+  },
+  "probeOk": {
+    "message": "Correct chat and empty composer found. Nothing sent."
+  },
+  "newMessage": {
+    "message": "Matching new user message detected; no further sends. Verify Work execution separately."
+  },
+  "historyChanged": {
+    "message": "Chat history changed; stopped to avoid sending to the wrong context."
+  },
+  "draftChanged": {
+    "message": "The extension’s draft changed or disappeared; stopped."
+  },
+  "notEditable": {
+    "message": "Composer not editable yet; will check again."
+  },
+  "pageChanged": {
+    "message": "Page state changed; stopped."
+  },
+  "inputFailed": {
+    "message": "Automatic input failed; nothing sent."
+  },
+  "preflight": {
+    "message": "Pre-send checks failed; stopped."
+  },
+  "sendUnavailable": {
+    "message": "Send button unavailable; draft kept for next check."
+  },
+  "afterClickChanged": {
+    "message": "Page or chat changed after clicking; delivery uncertain. Stopped."
+  },
+  "clickedVerify": {
+    "message": "Composer cleared or generation started after click. Verify delivery; no retry."
+  },
+  "quotaRetry": {
+    "message": "New explicit quota rejection; unchanged draft and no new message. Will retry."
+  },
+  "uncertainClick": {
+    "message": "Clicked once; no clear acceptance or quota rejection. Stopped to avoid duplicates."
+  },
+  "noResult": {
+    "message": "Page returned no result."
+  },
+  "interruptedRun": {
+    "message": "Previous attempt was interrupted; delivery uncertain. Stopped."
+  },
+  "deadline": {
+    "message": "Maximum wait reached; a draft may remain."
+  },
+  "checking": {
+    "message": "Checking or attempting send…"
+  },
+  "runError": {
+    "message": "Execution error; stopped to avoid misdelivery or duplicates."
+  },
+  "upgrade": {
+    "message": "Active plan cancelled on upgrade. Set a new plan."
+  },
+  "invalidUrl": {
+    "message": "Enter a valid ChatGPT conversation URL."
+  },
+  "invalidFields": {
+    "message": "Check URL, future time, one-line message, interval (1–30 min) and wait (1–48 h)."
+  },
+  "activePlan": {
+    "message": "An active plan exists; cancel it first."
+  },
+  "waitStart": {
+    "message": "Waiting to start."
+  },
+  "cancelDetail": {
+    "message": "Further checks cancelled; draft not cleared."
+  },
+  "unknownAction": {
+    "message": "Unknown action."
+  }
+}

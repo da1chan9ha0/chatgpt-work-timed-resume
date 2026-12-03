@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "ChatGPT Work 定時再開"
+  },
+  "extDescription": {
+    "message": "指定した ChatGPT チャットへの送信を予約し、送信できない場合に再試行します。"
+  },
+  "intro": {
+    "message": "メッセージを一度入力し、送信可能になるまで確認します。"
+  },
+  "language": {
+    "message": "表示言語"
+  },
+  "auto": {
+    "message": "ブラウザー設定"
+  },
+  "url": {
+    "message": "対象チャットのURL"
+  },
+  "useTab": {
+    "message": "現在のタブを使用"
+  },
+  "when": {
+    "message": "開始時刻（現地時刻）"
+  },
+  "message": {
+    "message": "メッセージ（1行）"
+  },
+  "defaultMessage": {
+    "message": "続けて"
+  },
+  "interval": {
+    "message": "確認間隔（分）"
+  },
+  "hours": {
+    "message": "最大待機（時間）"
+  },
+  "probe": {
+    "message": "確認（送信なし）"
+  },
+  "schedule": {
+    "message": "予約する"
+  },
+  "now": {
+    "message": "今すぐ開始"
+  },
+  "cancel": {
+    "message": "予約を取り消す"
+  },
+  "refresh": {
+    "message": "状態を更新"
+  },
+  "loading": {
+    "message": "読み込み中…"
+  },
+  "hint": {
+    "message": "対象タブとブラウザーを開き、PCのスリープを無効にしてください。下書き・チャットが変化した場合や送信結果が不明な場合は停止します。取消時に下書きは消去しません。"
+  },
+  "confirmNow": {
+    "message": "今すぐ開始しますか？対象チャットに実際に送信します。"
+  },
+  "noPlan": {
+    "message": "予約なし"
+  },
+  "startLabel": {
+    "message": "開始：{time}"
+  },
+  "nextLabel": {
+    "message": "次の確認：{time}"
+  },
+  "deadlineLabel": {
+    "message": "終了期限：{time}"
+  },
+  "countLabel": {
+    "message": "確認 {checks} 回、送信クリック {clicks} 回"
+  },
+  "lastLabel": {
+    "message": "前回の確認：{time}"
+  },
+  "failure": {
+    "message": "エラー：{detail}"
+  },
+  "scheduled": {
+    "message": "予約済み"
+  },
+  "waiting": {
+    "message": "送信可能になるまで待機"
+  },
+  "running": {
+    "message": "実行中"
+  },
+  "submitted": {
+    "message": "新規ユーザーメッセージを検出"
+  },
+  "clicked": {
+    "message": "送信クリック済み（要確認）"
+  },
+  "blocked": {
+    "message": "停止"
+  },
+  "unknown": {
+    "message": "結果不明のため停止"
+  },
+  "expired": {
+    "message": "待機期限に到達"
+  },
+  "cancelled": {
+    "message": "取消済み"
+  },
+  "checked": {
+    "message": "確認成功"
+  },
+  "multiTabs": {
+    "message": "対象チャットのタブを1つだけ開いてください。"
+  },
+  "noTab": {
+    "message": "対象チャットのタブが見つかりません。"
+  },
+  "idMismatch": {
+    "message": "チャットIDが一致しません。"
+  },
+  "noComposer": {
+    "message": "入力欄を一意に特定できません。送信していません。"
+  },
+  "busy": {
+    "message": "生成中のため重複防止のため停止しました。"
+  },
+  "draft": {
+    "message": "下書きがあるため上書きしません。"
+  },
+  "probeOk": {
+    "message": "対象チャットと空の入力欄を確認しました。送信していません。"
+  },
+  "newMessage": {
+    "message": "一致する新規メッセージを検出しました。再送しません。Workの実行は別途確認してください。"
+  },
+  "historyChanged": {
+    "message": "履歴が変わったため誤送信防止のため停止しました。"
+  },
+  "draftChanged": {
+    "message": "拡張機能の下書きが変更または消失したため停止しました。"
+  },
+  "notEditable": {
+    "message": "入力欄を編集できません。再確認します。"
+  },
+  "pageChanged": {
+    "message": "ページの状態が変化したため停止しました。"
+  },
+  "inputFailed": {
+    "message": "自動入力に失敗しました。送信していません。"
+  },
+  "preflight": {
+    "message": "送信前確認に失敗したため停止しました。"
+  },
+  "sendUnavailable": {
+    "message": "送信ボタンが使えません。下書きを保持し再確認します。"
+  },
+  "afterClickChanged": {
+    "message": "クリック後にページまたはチャットが変化しました。送信結果不明のため停止。"
+  },
+  "clickedVerify": {
+    "message": "クリック後に入力欄が空になったか生成が開始しました。再送せず、結果を確認してください。"
+  },
+  "quotaRetry": {
+    "message": "新たな明確な利用制限エラーを検出。下書きは同じで新規メッセージなし。再試行します。"
+  },
+  "uncertainClick": {
+    "message": "一度クリックしましたが、成功も利用制限拒否も確認できません。重複防止のため停止。"
+  },
+  "noResult": {
+    "message": "ページから結果が返りませんでした。"
+  },
+  "interruptedRun": {
+    "message": "前回の実行が中断され、送信結果不明のため停止しました。"
+  },
+  "deadline": {
+    "message": "最大待機時間に到達しました。下書きが残る場合があります。"
+  },
+  "checking": {
+    "message": "確認または送信試行中…"
+  },
+  "runError": {
+    "message": "実行エラー。誤送信・重複防止のため停止しました。"
+  },
+  "upgrade": {
+    "message": "更新により旧予約を取り消しました。再設定してください。"
+  },
+  "invalidUrl": {
+    "message": "有効なChatGPTチャットURLを入力してください。"
+  },
+  "invalidFields": {
+    "message": "URL、未来の時刻、1行のメッセージ、間隔（1〜30分）、待機（1〜48時間）を確認してください。"
+  },
+  "activePlan": {
+    "message": "実行中の予約があります。先に取り消してください。"
+  },
+  "waitStart": {
+    "message": "開始待ち。"
+  },
+  "cancelDetail": {
+    "message": "以降の確認を取り消しました。下書きは消去しません。"
+  },
+  "unknownAction": {
+    "message": "不明な操作。"
+  }
+}

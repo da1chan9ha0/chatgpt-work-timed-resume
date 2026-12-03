@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db
+*.zip
+.env
+.env.*
+*.log
+browser-profile/
+test-results/
+playwright-report/

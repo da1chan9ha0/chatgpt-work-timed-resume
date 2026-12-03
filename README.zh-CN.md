@@ -1,6 +1,8 @@
 # ChatGPT Work 定时续跑
 
-[English](README.md) · **v1.3.0** · Chrome / Edge 扩展（Manifest V3）
+[English](README.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
+[v1.3.0 预发行版](https://github.com/da1chan9ha0/chatgpt-work-timed-resume/releases/tag/v1.3.0) · Chrome / Edge 扩展（Manifest V3）
 
 面向 ChatGPT 网页会话的独立定时发送工具。用量恢复后，如果网页暂时仍不能发送消息，扩展保留草稿并定时检查，待发送按钮可用时尝试提交，适合需要在正常额度恢复后继续的长任务。
 

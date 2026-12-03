@@ -1,6 +1,8 @@
 # ChatGPT Work Timed Resume
 
-[简体中文](README.zh-CN.md) · **v1.3.0** · Manifest V3 · Chrome / Edge
+**English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
+[v1.3.0 pre-release](https://github.com/da1chan9ha0/chatgpt-work-timed-resume/releases/tag/v1.3.0) · Chrome / Edge · Manifest V3
 
 An independent browser extension that schedules a single message in an existing ChatGPT conversation. If the Send button is unavailable at the scheduled time, it retains the draft and periodically checks again. It is useful when a usage window has reset but the web interface is not yet ready to send.
 

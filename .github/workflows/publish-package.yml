@@ -1,0 +1,42 @@
+name: Publish extension ZIP to GitHub Packages
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    permissions:
+      packages: write
+    env:
+      RELEASE_TAG: v1.3.0
+      ZIP_SHA256: 3746b0a1237fbae997da8f1d143d81b60aaff1402b82c687037e21a46aef7ff8
+    steps:
+      - name: Install ORAS
+        uses: oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128 # v2
+        with:
+          version: 1.3.0
+      - name: Verify and publish the release ZIP
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          zip="chatgpt-work-timed-resume-${RELEASE_TAG}-extension.zip"
+          source="https://github.com/${GITHUB_REPOSITORY}"
+          target="ghcr.io/${GITHUB_REPOSITORY,,}:${RELEASE_TAG}"
+
+          curl --fail --silent --show-error --location --retry 3 \
+            --output "$zip" "${source}/releases/download/${RELEASE_TAG}/${zip}"
+          printf '%s  %s\n' "$ZIP_SHA256" "$zip" | sha256sum --check
+
+          printf '%s' "$GHCR_TOKEN" | oras login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
+          oras push "$target" --artifact-type application/zip \
+            --annotation "org.opencontainers.image.source=$source" \
+            --annotation "org.opencontainers.image.version=$RELEASE_TAG" \
+            --annotation "org.opencontainers.image.description=Chrome and Edge extension ZIP. Pull this artifact with ORAS or download the ZIP from GitHub Releases." \
+            --annotation "org.opencontainers.image.licenses=MIT" \
+            "${zip}:application/zip"
+
+          oras pull "$target" --output verified
+          printf '%s  %s\n' "$ZIP_SHA256" "verified/$zip" | sha256sum --check

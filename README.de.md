@@ -4,7 +4,13 @@
 
 [Vorabversion v1.3.0](https://github.com/da1chan9ha0/chatgpt-work-timed-resume/releases/tag/v1.3.0) · Erweiterung für Chrome und Edge (Manifest V3)
 
-Plant den Versand einer einzelnen Nachricht in einem ausgewählten ChatGPT-Webchat. Ist die Schaltfläche zum geplanten Zeitpunkt deaktiviert, behält die Erweiterung den Entwurf bei und prüft regelmäßig, ob das Senden wieder möglich ist. Sie wartet auf das reguläre Zurücksetzen des Nutzungslimits. Das Projekt ist unabhängig von OpenAI. Ob eine Work-Aufgabe fortgesetzt wurde, muss nach dem Senden separat geprüft werden.
+**Eine Ausweichmöglichkeit im Browser, wenn Codex Auto Resume eine wegen des Nutzungslimits unterbrochene Aufgabe nicht wieder aufnimmt.** Voraussetzung ist, dass du denselben Work-Chat in der ChatGPT-Weboberfläche öffnen und die Aufgabe dort fortsetzen kannst.
+
+## Wann die Erweiterung hilft
+
+Plane zum Beispiel eine Nachricht wie „Bitte weitermachen“ für den erwarteten Zeitpunkt, zu dem das Nutzungslimit zurückgesetzt wird. Ist die Schaltfläche „Senden“ dann noch deaktiviert, behält die Erweiterung den Entwurf und prüft in dem von dir gewählten Intervall erneut. Sobald die Schaltfläche verfügbar ist, sendet sie die Nachricht, um die Aufgabe im ursprünglichen Chat fortzusetzen.
+
+Die unabhängige Erweiterung wartet auf die reguläre Rücksetzung des Nutzungslimits und verwendet das normale Eingabefeld der ChatGPT-Weboberfläche. Prüfe nach dem Versand im Chat, ob die Aufgabe tatsächlich fortgesetzt wurde. Das Verhalten bei der Rücksetzung des Limits in einer echten Work-Sitzung ist noch nicht geprüft.
 
 ## Funktionen
 

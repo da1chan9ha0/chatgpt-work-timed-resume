@@ -4,7 +4,13 @@
 
 [Versión preliminar v1.3.0](https://github.com/da1chan9ha0/chatgpt-work-timed-resume/releases/tag/v1.3.0) · Extensión para Chrome y Edge (Manifest V3)
 
-Programa el envío de un solo mensaje en una conversación web de ChatGPT. Si el botón de envío sigue deshabilitado a la hora prevista, la extensión conserva el borrador y comprueba periódicamente si puede enviarlo. La extensión espera al restablecimiento normal del cupo. Es un proyecto independiente de OpenAI. Si aparece un mensaje nuevo, comprueba por separado si se ha reanudado la tarea de Work.
+**Una alternativa en el navegador cuando Codex Auto Resume deja en pausa una tarea interrumpida por el límite de uso.** Úsala si puedes abrir la misma conversación de Work en la web de ChatGPT y continuar la tarea allí.
+
+## Cuándo usarla
+
+Por ejemplo, programa un mensaje como «Continúa» para la hora prevista de restablecimiento del cupo. Si a esa hora el botón Enviar sigue deshabilitado, la extensión conserva el borrador y vuelve a comprobarlo con el intervalo que elijas. Cuando el botón se habilita, envía el mensaje para intentar reanudar la tarea en la conversación original.
+
+Esta extensión independiente espera al restablecimiento normal del cupo y utiliza el cuadro de mensaje de la web de ChatGPT. Después del envío, comprueba en la conversación si la tarea se reanudó. El restablecimiento del cupo en una sesión real de Work sigue pendiente de validación.
 
 ## Funciones
 

@@ -4,7 +4,13 @@
 
 [Préversion v1.3.0](https://github.com/da1chan9ha0/chatgpt-work-timed-resume/releases/tag/v1.3.0) · Extension pour Chrome et Edge (Manifest V3)
 
-Programmez l’envoi d’un seul message dans une conversation web ChatGPT. Si le bouton d’envoi est désactivé à l’heure prévue, l’extension conserve le brouillon et vérifie régulièrement si l’envoi est possible. Elle attend le rétablissement normal du quota d’utilisation. Ce projet est indépendant d’OpenAI. Après l’envoi, vérifiez séparément si la tâche Work a repris.
+**Une solution de secours dans le navigateur lorsque Codex Auto Resume laisse en pause une tâche interrompue par le quota d’utilisation.** Elle s’applique si vous pouvez ouvrir la même conversation Work sur le site de ChatGPT et y poursuivre la tâche.
+
+## Quand utiliser l’extension
+
+Par exemple, programmez un message comme « Continue » pour l’heure prévue de rétablissement du quota. Si le bouton d’envoi est encore désactivé à cette heure, l’extension conserve le brouillon et vérifie de nouveau à l’intervalle choisi. Lorsque l’envoi devient possible, elle transmet le message pour tenter de reprendre la tâche dans la conversation d’origine.
+
+Cette extension indépendante attend le rétablissement normal du quota et utilise le champ de saisie du site de ChatGPT. Après l’envoi, vérifiez dans la conversation que la tâche a effectivement repris. Le rétablissement du quota dans une session Work réelle reste à valider.
 
 ## Fonctionnalités
 

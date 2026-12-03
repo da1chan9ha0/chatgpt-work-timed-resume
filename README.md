@@ -4,9 +4,13 @@
 
 [v1.3.0 pre-release](https://github.com/da1chan9ha0/chatgpt-work-timed-resume/releases/tag/v1.3.0) · Chrome / Edge · Manifest V3
 
-An independent browser extension that schedules a single message in an existing ChatGPT conversation. If the Send button is unavailable at the scheduled time, it retains the draft and periodically checks again. It is useful when a usage window has reset but the web interface is not yet ready to send.
+**A browser fallback when Codex Auto Resume leaves a task paused by a usage limit.** Use it when you can open the same ChatGPT Work conversation on the web and continue the task there.
 
-This is **not an official OpenAI product**. It does not bypass limits, request extra quota, use private APIs, or restore a local Codex session directly. A message appearing in the conversation is not proof that a Work task or local execution environment resumed.
+## When to use it
+
+Schedule a message such as “Continue” for the expected quota reset time. If ChatGPT’s Send button is still unavailable, the extension keeps the draft and checks again at the interval you choose. When the button becomes available, it submits the message to try to resume the task in the original conversation.
+
+This independent extension uses ChatGPT’s regular web composer after normal quota recovery. Check the conversation to confirm that the task actually resumes after the message is submitted. Live recovery after a Work quota reset remains unverified.
 
 ## Features
 

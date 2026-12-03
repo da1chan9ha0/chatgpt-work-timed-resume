@@ -8,6 +8,8 @@
 
 ## Cuándo usarla
 
+**Caso observado el 2 de diciembre de 2026.** Codex Auto Resume detectó primero Codex CLI `0.167.0-alpha.4.1`. El diagnóstico mostró después que la aplicación de escritorio ejecutaba el servidor de Codex con `0.171.0-alpha.13.2`. Esa segunda compilación superó las comprobaciones locales de compatibilidad. En ese momento aún faltaba validar la recuperación en una sesión real y seguía sin determinarse por qué no se había reanudado la tarea.
+
 Por ejemplo, programa un mensaje como «Continúa» para la hora prevista de restablecimiento del cupo. Si a esa hora el botón Enviar sigue deshabilitado, la extensión conserva el borrador y vuelve a comprobarlo con el intervalo que elijas. Cuando el botón se habilita, envía el mensaje para intentar reanudar la tarea en la conversación original.
 
 Esta extensión independiente espera al restablecimiento normal del cupo y utiliza el cuadro de mensaje de la web de ChatGPT. Después del envío, comprueba en la conversación si la tarea se reanudó. El restablecimiento del cupo en una sesión real de Work sigue pendiente de validación.

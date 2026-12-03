@@ -8,6 +8,8 @@
 
 ## When to use it
 
+**Example from December 2, 2026.** Codex Auto Resume initially detected Codex CLI `0.167.0-alpha.4.1`, and its diagnostics then found that the desktop app was running its Codex server with `0.171.0-alpha.13.2`. The newer build passed local compatibility checks. End-to-end recovery on that build was still unverified, and the cause of the missed resume remained undetermined.
+
 Schedule a message such as “Continue” for the expected quota reset time. If ChatGPT’s Send button is still unavailable, the extension keeps the draft and checks again at the interval you choose. When the button becomes available, it submits the message to try to resume the task in the original conversation.
 
 This independent extension uses ChatGPT’s regular web composer after normal quota recovery. Check the conversation to confirm that the task actually resumes after the message is submitted. Live recovery after a Work quota reset remains unverified.

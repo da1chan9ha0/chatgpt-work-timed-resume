@@ -8,6 +8,8 @@
 
 ## Quand utiliser l’extension
 
+**Exemple observé le 2 décembre 2026.** Codex Auto Resume a d’abord détecté Codex CLI `0.167.0-alpha.4.1`. Le diagnostic a ensuite montré que l’application de bureau utilisait `0.171.0-alpha.13.2` pour exécuter son serveur Codex. Cette version plus récente a réussi les vérifications locales de compatibilité. La reprise en conditions réelles restait à valider et la cause de l’absence de reprise demeurait indéterminée.
+
 Par exemple, programmez un message comme « Continue » pour l’heure prévue de rétablissement du quota. Si le bouton d’envoi est encore désactivé à cette heure, l’extension conserve le brouillon et vérifie de nouveau à l’intervalle choisi. Lorsque l’envoi devient possible, elle transmet le message pour tenter de reprendre la tâche dans la conversation d’origine.
 
 Cette extension indépendante attend le rétablissement normal du quota et utilise le champ de saisie du site de ChatGPT. Après l’envoi, vérifiez dans la conversation que la tâche a effectivement repris. Le rétablissement du quota dans une session Work réelle reste à valider.

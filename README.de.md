@@ -8,6 +8,8 @@
 
 ## Wann die Erweiterung hilft
 
+**Beispiel aus der Diagnose vom 2. Dezember 2026.** Codex Auto Resume erkannte zunächst Codex CLI `0.167.0-alpha.4.1`. Die weitere Diagnose zeigte, dass die Desktop-App ihren Codex-Server mit `0.171.0-alpha.13.2` betrieb. Der neuere Build bestand die lokalen Kompatibilitätsprüfungen. Die tatsächliche Wiederaufnahme mit diesem Build war zu diesem Zeitpunkt ungeprüft, und die Ursache für die ausgebliebene Fortsetzung blieb offen.
+
 Plane zum Beispiel eine Nachricht wie „Bitte weitermachen“ für den erwarteten Zeitpunkt, zu dem das Nutzungslimit zurückgesetzt wird. Ist die Schaltfläche „Senden“ dann noch deaktiviert, behält die Erweiterung den Entwurf und prüft in dem von dir gewählten Intervall erneut. Sobald die Schaltfläche verfügbar ist, sendet sie die Nachricht, um die Aufgabe im ursprünglichen Chat fortzusetzen.
 
 Die unabhängige Erweiterung wartet auf die reguläre Rücksetzung des Nutzungslimits und verwendet das normale Eingabefeld der ChatGPT-Weboberfläche. Prüfe nach dem Versand im Chat, ob die Aufgabe tatsächlich fortgesetzt wurde. Das Verhalten bei der Rücksetzung des Limits in einer echten Work-Sitzung ist noch nicht geprüft.
